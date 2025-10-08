@@ -1,0 +1,31 @@
+league : premier_league
+start_year : 2018
+end_year : 2025
+seed : 54
+
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  processed_dir: data/processed
+  models_dir: models
+  logs_dir: logs
+  reports_dir: docs
+
+  evaluation:
+  metrics: [logloss, brier, ece]
+  split:
+    train: "2018-08-01:2023-12-31"
+    valid: "2024-01-01:2024-06-30"
+    test:  "2024-07-01:2024-12-31"
+  rolling_backtest:
+    start: "2025-01-01"
+    end:   "2025-07-31"
+    frequency: "matchday"   # o 'weekly'
+
+calibration:
+  enabled: true
+  method: isotonic   # opciones: isotonic | platt
+
+betting_policy:
+  edge_min: 0.05     # 2%
+  kelly_fraction: 0.5

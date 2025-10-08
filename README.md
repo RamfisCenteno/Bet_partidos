@@ -1,0 +1,1 @@
+Problema y Objetivo: Apostar depende del azar y puede terminar en perdidas grandes por "instinto" Objetivo: Crear herramientas y decisiones matematicas que ayuden a tomar decisiones de manera mas segura y estable y reproducible.

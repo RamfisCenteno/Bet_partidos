@@ -1,0 +1,18 @@
+# Datos y modelos (no versionar)
+data/
+models/
+logs/
+.env
+
+# Python & notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# Sistemas/IDE
+.DS_Store
+Thumbs.db
+.vscode/
