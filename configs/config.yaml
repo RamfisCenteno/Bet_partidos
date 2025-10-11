@@ -1,5 +1,6 @@
 league : premier_league
-start_year : 2018
+league_id : 9
+start_year : 2008
 end_year : 2025
 seed : 54
 
@@ -14,7 +15,7 @@ paths:
   evaluation:
   metrics: [logloss, brier, ece]
   split:
-    train: "2018-08-01:2023-12-31"
+    train: "2009-01-01:2023-12-31"
     valid: "2024-01-01:2024-06-30"
     test:  "2024-07-01:2024-12-31"
   rolling_backtest:
